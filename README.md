@@ -53,4 +53,4 @@ python -m streamlit run app.py
 
 ## Live demo
 
-[Add your Streamlit Cloud link here once deployed]
+https://smart-timetable-gen.streamlit.app
